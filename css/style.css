@@ -1,0 +1,558 @@
+:root {
+    --accent: #cbfe1c;
+}
+::selection{
+    background-color: var(--accent) !important;
+    color: #000 !important;
+}
+
+.maincolor{
+    color: #cbfe1c;
+}
+.bg-dark{
+    background-color: #000 !important;
+}
+ 
+
+body {
+   
+     font-family: "Oswald", sans-serif;
+     font-weight: 600;
+}
+ 
+/*NAVBAR  */
+#logo {
+    color: var(--accent) !important;
+}
+ 
+.nav-link.active {
+    color: var(--accent) !important;
+}
+ 
+.nav-link:hover {
+    color: var(--accent) !important;
+}
+ 
+.btn-icon:hover {
+    color: var(--accent) !important;
+}
+ 
+/* Sign In */
+#signInBtn {
+    background-color: var(--accent);
+    color: #000;
+    border: none;
+    position: relative;
+    transition: 0.3s;
+    
+}
+ 
+#signInBtn:hover {
+    background-color: #b8e619;
+    /* background-image: linear-gradient(50deg ,#cbfe1c 30% ,
+     #e9f9b3, #abd414 60%  ) !important; */
+    color:#000;
+    
+}
+ 
+/* Tournaments Button  */
+#signInBtns {
+    background-color: transparent;
+    color: var(--accent);
+    border: 1px solid var(--accent);
+}
+ 
+#signInBtns:hover {
+    background-color: var(--accent);
+    color: #000 !important; 
+}
+ 
+/*  HERO SECTION  */
+#hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 80px;  /* offset for fixed navbar */
+    padding-bottom: 60px;
+ 
+    /* Background image with dark overlay */
+    background-color: #000;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.85), rgba(19, 19, 19, 0.85)),
+        url('../img/hero-bg-H6PoyNYD.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+ 
+
+.hero-title {
+    font-size: clamp(2.2rem, 5vw, 4rem);
+    font-weight: 900;
+    line-height: 1.1;
+    letter-spacing: -1px;
+}
+ 
+/* "GAMING" word in accent color */
+.hero-title span {
+    color: var(--accent) !important;
+}
+ 
+
+#img-hero-wrapper {
+    background: linear-gradient(to right, var(--accent), #4ade80);
+    border-radius: 16px;
+    padding: 3px;
+}
+ 
+#img-hero {
+    border-radius: 14px;
+    display: block;
+    width: 100%;
+    height: 500px;
+}
+ 
+
+#floating-card {
+    bottom: -20px;
+    left: -15px;
+    z-index: 10;
+    min-width: 180px;
+}
+ 
+#trophy-icon {
+    color: var(--accent);
+}
+ 
+
+
+
+@keyframes floatUp {
+    0%, 100% { transform: translateY(0px); }
+    50%       { transform: translateY(-12px); }
+}
+ 
+#imgcontent {
+    animation: floatUp 4s ease-in-out infinite;
+} 
+
+/* latest game */
+ #latest-p{
+    color: var(--accent);
+ }
+ .title-with-lines {
+    position: relative ;
+    display: inline-block ;
+}
+
+
+.title-with-lines::before,
+.title-with-lines::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 2px;
+    width: 32px; 
+}
+
+
+.title-with-lines::before {
+    left: -40px;
+    background: linear-gradient(to right, transparent, var(--accent), var(--accent));
+}
+
+
+.title-with-lines::after {
+    right: -40px;
+    background: linear-gradient(to left, transparent, var(--accent), var(--accent));
+}
+
+
+@media (min-width: 640px) {
+    .title-with-lines::before,
+    .title-with-lines::after {
+        width: 64px; 
+    }
+    
+    .title-with-lines::before {
+        left: -80px;
+    }
+    
+    .title-with-lines::after {
+        right: -80px;
+    }
+}
+#latest-game .carousel-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+
+.carousel-inner {
+    
+    padding: 0 60px;
+    overflow: hidden;
+}
+#latest-game .carousel-item .row {
+    margin: 0 !important;
+}
+.custom-prev,
+.custom-next{
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: transparent;
+    border: 1px solid white;
+    transition: 0.3s;
+
+
+
+}
+.custom-prev:hover ,
+.custom-next:hover{
+     color: var(--accent) !important;
+      border: 1px solid var(--accent);
+}
+.rounded-4{
+    border-radius: 1.5rem !important;
+}
+/*  WHAT WE DO section */
+
+.triangle-top-left{
+    top: -1.5rem;
+    left: -1.5rem;
+    width: 0;
+    height: 0;
+    border-top: 24px solid #6b7280;    
+    border-right: 24px solid transparent;
+    transition: all 0.3s;
+}
+
+
+.triangle-bottom-right{
+    bottom: -1.5rem;
+    right: -1.5rem;
+    width: 0;
+    height: 0;
+    border-bottom: 24px solid #6b7280; 
+    border-left: 24px solid transparent;
+    transition: all 0.3s;
+}
+
+
+.game-card {
+    background-color: #1A1A1A;
+    border: 1px solid #374151 !important;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+}
+
+
+.game-card h3 {
+    font-size: 1rem !important;
+    margin-top: 15px;
+    line-height: 1.2;
+}
+
+
+#We-Do .row {
+    --bs-gutter-x: 1.5rem; 
+    --bs-gutter-y: 1.5rem;
+}
+
+.game-card:hover {
+    border-color: var(--accent) !important;
+}
+.game-card:hover .triangle-top-left {
+    top: 1rem;
+    left: 1rem;
+    border-top-color: var(--accent); /* primary color */
+}
+
+.game-card:hover .triangle-bottom-right {
+    bottom: 1rem;
+    right: 1rem;
+    border-bottom-color: var(--accent); /* primary color */
+}
+.bg-icons,
+.bg-con{
+    background-color: #1e2939;
+}
+.icon-box {
+    width: 48px;        
+    height: 48px;       
+    transition: all 0.3s;
+}
+
+@media (min-width: 768px) {
+    .icon-box {
+        width: 64px;    /* md:w-16 */
+        height: 64px;   /* md:h-16 */
+    }
+}
+
+
+.game-card:hover .icon-box {
+    background-color: var(--accent);
+    color: #000;
+}
+.img-square {
+    aspect-ratio: 1 / 1;  /* aspect-square */
+}
+.img-square img{
+    object-fit: cover;
+}
+
+/* sponsors */
+
+#sponsors{
+    background: radial-gradient(#cbfe1c ,   #000 );
+    height: 450px !important;
+}
+.title-lines{
+  display: block;            
+    width: 70%;                
+    height: 2px;                
+    margin: 100px auto;         
+    background: linear-gradient(to right, transparent, #cbfe1c, transparent);
+    box-shadow: 0 0 15px #cbfe1c,
+}
+.logo-slider {
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  width: 100%;
+  margin-top: 5rem ;
+}
+
+.logo-track {
+  display: flex;
+  width: calc(180px * 20); 
+}
+
+.gaming-card {
+  width: 110px; 
+  margin: 0 15px;
+  flex-shrink: 0;
+}
+
+.gaming-card img {
+  width: 100%;
+  border-radius: 13px;
+  box-shadow: 0 0 10px rgba(203, 254, 28, 0.2);
+}
+
+
+.track-left {
+  animation: scrollLeft 50s linear infinite;
+}
+
+@keyframes scrollLeft {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-190px * 10)); } /* (عرض الكارد + المارجن) × عدد الشعارات الأصلية */
+}
+
+
+.track-right {
+  animation: scrollRight 55s linear infinite;
+}
+
+@keyframes scrollRight {
+  0% { transform: translateX(calc(-190px * 10)); }
+  100% { transform: translateX(0); }
+}
+/* our tame */
+.team-container > .col {
+    cursor: pointer;
+}
+
+
+.team-container.g-4 {
+    --bs-gutter-x: 2rem; 
+    --bs-gutter-y: 2rem;
+}
+.overlay-gradient {
+    background: linear-gradient(to top, #000, #000, #000);
+    pointer-events: none; 
+}
+
+
+.opacity-60 {
+    opacity: 0.6 !important;
+}
+#tame-text{
+    right: 0;
+    left: 0;
+    bottom: 0;
+}
+
+.rotate-text {
+    display: inline-block;
+    transform: rotate(90deg); 
+    white-space: nowrap; 
+}
+
+#tame-text {
+    transform: translateY(-30px);
+    opacity: .5;                  
+    transition: all 0.4s ease;  
+    z-index: 2;
+}
+
+
+.item-card:hover #tame-text {
+          
+    opacity: 3;                  
+}
+
+
+.item-card:hover .overlay-gradient {
+   
+    background: linear-gradient(to top,#374151, transparent) !important;
+    opacity: 0.4 !important;
+}
+
+.item-card .main-text .rotate-text {
+    transition: all 0.4s ease;
+    opacity: 0;
+    transform: rotate(-90deg) translateX(20px); 
+}
+
+
+.item-card:hover .main-text .rotate-text {
+    opacity: 1;
+    transform: rotate(-90deg) translateX(0); 
+}
+
+.bg-custom-dark {
+    background-color: #223245 !important;
+}
+
+.icon-shape {
+    width: 64px;  
+    height: 64px; 
+}
+
+
+.bg-primary {
+    background-color: var(--accent) !important;
+    color: #000; 
+}
+.bg-custom-green{
+    background: linear-gradient( to right #4ade80 ,  var(--accent)) !important;
+}
+
+/* تحسين كارد المعلومات الداكن */
+.bg-custom-dark {
+    background-color: #1e2632 !important; 
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* ضبط حجم الدائرة الصفراء */
+.icon-shape {
+    width: 60px;
+    height: 60px;
+    min-width: 60px; 
+}
+
+
+.bg-custom-green {
+    background: linear-gradient(135deg, #cbfe1c 0%, #4ade80 100%) !important;
+}
+
+
+.social-icon-black {
+    width: 45px;
+    height: 45px;
+    background-color: #000;
+    color: #cbfe1c;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.social-icon-black:hover {
+    transform: translateY(-5px);
+    background-color: #222;
+}
+
+
+.bg-custom-dark h3 {
+    letter-spacing: -0.5px;
+}
+
+.custom-input {
+    background-color: #2a3441 !important; 
+    border: 1px solid #3d4b5d !important;
+    color: white !important;
+    padding: 12px 15px;
+    transition: 0.3s;
+}
+
+.custom-input:focus {
+    border-color: var(--accent) !important;
+    box-shadow: 0 0 0 0.25rem rgba(203, 254, 28, 0.1);
+    background-color: #2a3441 !important;
+}
+
+.custom-input::placeholder {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+
+.btn-primary {
+    background-color: var(--accent) !important;
+    border: none !important;
+}
+
+.btn-primary:hover {
+    background-color: #b8e619 !important;
+    transform: translateY(-2px);
+}
+
+
+.form-check-input:checked {
+    background-color: var(--accent) !important;
+    border-color: var(--accent) !important;
+}
+/* footer */
+footer h5 {
+
+    font-size: 1.25rem;
+    letter-spacing: 0.5px;
+}
+
+footer ul li {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+
+.hover-neon:hover {
+    color: var(--accent) !important;
+    
+}
+
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+
+.text-secondary {
+    color: #a0a0a0 !important;
+}
+
+footer hr {
+    border-top: 1px solid #374151 !important;
+}

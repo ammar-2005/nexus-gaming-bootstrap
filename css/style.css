@@ -49,8 +49,7 @@ body {
  
 #signInBtn:hover {
     background-color: #b8e619;
-    /* background-image: linear-gradient(50deg ,#cbfe1c 30% ,
-     #e9f9b3, #abd414 60%  ) !important; */
+
     color:#000;
     
 }
@@ -72,10 +71,8 @@ body {
     min-height: 100vh;
     display: flex;
     align-items: center;
-    padding-top: 80px;  /* offset for fixed navbar */
+    padding-top: 80px;  
     padding-bottom: 60px;
- 
-    /* Background image with dark overlay */
     background-color: #000;
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.85), rgba(19, 19, 19, 0.85)),
@@ -93,7 +90,7 @@ body {
     letter-spacing: -1px;
 }
  
-/* "GAMING" word in accent color */
+
 .hero-title span {
     color: var(--accent) !important;
 }
@@ -123,18 +120,7 @@ body {
 #trophy-icon {
     color: var(--accent);
 }
- 
 
-
-
-@keyframes floatUp {
-    0%, 100% { transform: translateY(0px); }
-    50%       { transform: translateY(-12px); }
-}
- 
-#imgcontent {
-    animation: floatUp 4s ease-in-out infinite;
-} 
 
 /* latest game */
  #latest-p{
@@ -271,13 +257,13 @@ body {
 .game-card:hover .triangle-top-left {
     top: 1rem;
     left: 1rem;
-    border-top-color: var(--accent); /* primary color */
+    border-top-color: var(--accent); 
 }
 
 .game-card:hover .triangle-bottom-right {
     bottom: 1rem;
     right: 1rem;
-    border-bottom-color: var(--accent); /* primary color */
+    border-bottom-color: var(--accent); 
 }
 .bg-icons,
 .bg-con{
@@ -291,8 +277,8 @@ body {
 
 @media (min-width: 768px) {
     .icon-box {
-        width: 64px;    /* md:w-16 */
-        height: 64px;   /* md:h-16 */
+        width: 64px;    
+        height: 64px;   
     }
 }
 
@@ -302,7 +288,7 @@ body {
     color: #000;
 }
 .img-square {
-    aspect-ratio: 1 / 1;  /* aspect-square */
+    aspect-ratio: 1 / 1;  
 }
 .img-square img{
     object-fit: cover;
@@ -354,7 +340,7 @@ body {
 
 @keyframes scrollLeft {
   0% { transform: translateX(0); }
-  100% { transform: translateX(calc(-190px * 10)); } /* (عرض الكارد + المارجن) × عدد الشعارات الأصلية */
+  100% { transform: translateX(calc(-190px * 10)); }
 }
 
 
@@ -447,13 +433,13 @@ body {
     background: linear-gradient( to right #4ade80 ,  var(--accent)) !important;
 }
 
-/* تحسين كارد المعلومات الداكن */
+
 .bg-custom-dark {
     background-color: #1e2632 !important; 
     border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
-/* ضبط حجم الدائرة الصفراء */
+
 .icon-shape {
     width: 60px;
     height: 60px;
